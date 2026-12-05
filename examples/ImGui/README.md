@@ -19,7 +19,7 @@ em++ --shell-file shell.html --use-port=../../ports/ImGui/imgui.py:backend=glfw:
 ```sh
 # create a build folder
 mkdir /tmp/imgui
-em++ -s ASYNCIFY=1 --shell-file shell.html --use-port=../../ports/ImGui/imgui.py:backend=glfw:renderer=wgpu main_glfw_wgpu.cpp -o /tmp/imgui/index.html
+em++ -std=c++20 -s ASYNCIFY=1 --shell-file shell.html --use-port=../../ports/ImGui/imgui.py:backend=glfw:renderer=wgpu main_glfw_wgpu.cpp -o /tmp/imgui/index.html
 ```
 
 > [!WARNING]

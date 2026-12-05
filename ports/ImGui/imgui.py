@@ -15,15 +15,15 @@
 import os
 from typing import Union, Dict, Optional
 
-TAG = '1.93.0'
+TAG = '1.93.1'
 
 # Run this file as a script to see which command to run to generate the checksums
 DISTRIBUTIONS = {
     'master': {
-        'hash': 'd8664d6820e7062f547e42a22bfcc91428e79d7fddbcaf78c0296cb1531613023352d7db29aa9634f6901835052a20feae4dbc5ee0fe27c9f5ce6592c0275656'
+        'hash': 'd96f3ff05fbd472171af97fb6bbd7f016a973efd4f7c7c1e1f1ddeafe64e058b8fa6b1c86be50ec848c5a335cf9c265e06ce757f3979f70d103ae256ba142cd8'
     },
     'docking': {
-        'hash': 'a693f8fd99f4676b465eadcef4073d8fb9fc7cc72b0bff6f3ee9723be8d3eead2bdbde467fd80d4f82a9366b8e5ecdb9f76ef0da19423c8774addea08fe30af9'
+        'hash': '4d7258eab9c51658656374057f9ee428f7287879a9484a9a59a92412cb51846224879150acd5bc0928d3dc3867920adb7cf8d544b8b73eb675b6b6f84d91263c'
     }
 }
 
